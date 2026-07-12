@@ -112,6 +112,14 @@ int main(void)
 
 	 HAL_Delay(100);
 
+	 int x = 125;
+
+	 while ( x > 25){
+		 __HAL_TIM_SET_COMPARE(&htim4 , TIM_CHANNEL_1 , x);
+		 x--;
+		 HAL_Delay(300);
+	 }
+
 
     /* USER CODE END WHILE */
 
