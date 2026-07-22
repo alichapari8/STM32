@@ -1,0 +1,10 @@
+21:35:31 **** Incremental Build of configuration Debug for project printf_debug ****
+make -j12 all 
+arm-none-eabi-size  printf_debug.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8792	    104	   1912	  10808	   2a38	printf_debug.elf
+Finished building: default.size.stdout
+ 
+
+21:35:31 Build Finished. 0 errors, 0 warnings. (took 211ms)
+

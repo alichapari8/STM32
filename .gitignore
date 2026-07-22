@@ -1,0 +1,43 @@
+# فایل‌های موقت کامپایلر (Keil, GCC, ...)
+*.o
+*.d
+*.crf
+*.htm
+*.dep
+*.map
+*.bak
+*.lnp
+*.lst
+*.iex
+*.sct
+*.scvd
+*.dbg*
+*.elf
+*.axf
+
+# فایل‌های خروجی (هگز و باینری رو معمولاً آپلود نمی‌کنیم)
+*.hex
+*.bin
+
+# فایل‌های تنظیمات کاربری IDE (اینارو هر کسی خودش می‌سازه)
+*.uvguix.*
+*.uvgui.*
+*.launch
+.settings/
+
+# پوشه‌های ساخته شده برای کامپایل (مهم‌ترین بخش)
+Debug/
+Release/
+Build/
+RTE/        # برای Keil
+TouchGFX/build/  # اگه از TouchGFX استفاده می‌کنی
+
+# فایل‌های مخصوص CubeMX
+.mxproject
+
+# فایل‌های گزارش دیباگر
+JLinkLog.txt
+
+# فایل‌های پشتیبان ویندوز و مک
+Thumbs.db
+.DS_Store

@@ -1,0 +1,10 @@
+21:16:22 **** Build of configuration Debug for project steper_motor ****
+make -j12 all 
+arm-none-eabi-size  steper_motor.elf 
+   text	   data	    bss	    dec	    hex	filename
+   4720	     12	   1572	   6304	   18a0	steper_motor.elf
+Finished building: default.size.stdout
+ 
+
+21:16:23 Build Finished. 0 errors, 0 warnings. (took 349ms)
+

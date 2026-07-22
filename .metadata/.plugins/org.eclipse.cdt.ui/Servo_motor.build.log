@@ -1,0 +1,10 @@
+21:16:21 **** Build of configuration Debug for project Servo_motor ****
+make -j12 all 
+arm-none-eabi-size  Servo_motor.elf 
+   text	   data	    bss	    dec	    hex	filename
+   7076	     12	   1644	   8732	   221c	Servo_motor.elf
+Finished building: default.size.stdout
+ 
+
+21:16:21 Build Finished. 0 errors, 0 warnings. (took 402ms)
+
